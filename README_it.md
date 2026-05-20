@@ -1,13 +1,13 @@
-# PdS Progetto 2.1 - Backup di Emergenza - Gruppo 9
+# Programmazione di Sistema - Progetto: Backup di Emergenza
 
 
 
 
 ## Membri del Team
-- s324114: FedericoMorro
-- s319526: RedonKarakaci
-- s323221: RedbHarry
-- s303280: manarrre
+- [Federico Morro](https://github.com/FedericoMorro)
+- [Enrico Mazzon](https://github.com/RedbHarry)
+- [Manar Mlaiji](https://github.com/manarrre)
+- [Redon Karakaci](https://github.com/RedonKarakaci)
 
 
 
